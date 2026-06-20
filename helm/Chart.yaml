@@ -1,0 +1,5 @@
+apiVersion: v2
+name: sms-spam-classifier
+description: SMS Spam Classifier ML Model Serving
+version: 0.1.0
+appVersion: "1.0"

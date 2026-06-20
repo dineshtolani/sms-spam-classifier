@@ -1,0 +1,29 @@
+replicaCount: 2
+
+image:
+  repository: dineshtolani/sms-spam-classifier
+  tag: latest
+  pullPolicy: IfNotPresent
+
+service:
+  type: ClusterIP
+  port: 8000
+
+resources:
+  requests:
+    cpu: 250m
+    memory: 256Mi
+  limits:
+    cpu: 500m
+    memory: 512Mi
+
+hpa:
+  enabled: true
+  minReplicas: 2
+  maxReplicas: 5
+  targetCPUUtilizationPercentage: 70
+
+namespace: sms-spam-classifier
+
+ingress:
+  enabled: false

@@ -1,0 +1,13 @@
+apiVersion: rbac.authorization.k8s.io/v1
+kind: RoleBinding
+metadata:
+  name: sms-spam-binding
+  namespace: sms-spam-classifier
+subjects:
+- kind: ServiceAccount
+  name: sms-spam-sa
+  namespace: sms-spam-classifier
+roleRef:
+  kind: Role
+  name: sms-spam-role
+  apiGroup: rbac.authorization.k8s.io
