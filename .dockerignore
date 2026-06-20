@@ -1,0 +1,9 @@
+.git/
+notebook/
+helm/
+k8s/
+argocd/
+monitoring/
+.github/
+README.md
+*.md
